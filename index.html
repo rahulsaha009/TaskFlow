@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskTracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="background-shape shape1"></div>
+    <div class="background-shape shape2"></div>
+
+    <main class="todo-container">
+
+        <div class="header">
+            <div>
+                <p class="small-title">STAY ORGANIZED</p>
+                <h1>My Tasks ✨</h1>
+                <p id="date"></p>
+            </div>
+
+            <div class="task-icon">
+                <i class="fa-solid fa-list-check"></i>
+            </div>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-container">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What needs to be done?"
+                maxlength="80"
+            >
+
+            <button id="addButton" aria-label="Add Task">
+                <i class="fa-solid fa-plus"></i>
+            </button>
+
+        </div>
+
+        <!-- Task List -->
+        <ul id="taskList"></ul>
+
+        <!-- Footer -->
+        <div class="footer">
+
+            <span id="taskCount">
+                0 tasks remaining
+            </span>
+
+            <button id="clearCompleted">
+                <i class="fa-solid fa-trash-can"></i>
+                Clear completed
+            </button>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
